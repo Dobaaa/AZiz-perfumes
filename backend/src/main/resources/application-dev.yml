@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecommerce_db
+    username: ecommerce_user
+    password: your_password
+  redis:
+    host: localhost
+    port: 6379
+
+jwt:
+  secret: c3VwZXItc2VjcmV0LWtleS1jaGFuZ2UtbWUtbWluLTMyaGFycyE=
+  access-token-expiry: 86400000
+  refresh-token-expiry: 604800000
+
+paymob:
+  api-key: your_paymob_api_key
+  integration-id: your_integration_id
+  iframe-id: your_iframe_id
+  hmac-secret: your_hmac_secret
